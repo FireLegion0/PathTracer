@@ -5,13 +5,13 @@
 
 void Scene::Render(Framebuffer& framebuffer, Camera& camera)
 {
-	for (int x = 0; x < framebuffer.GetHeight(); ++x)
+	for (int y = 0; y < framebuffer.GetHeight(); ++y)
 	{
-		for (int y = 0; y < framebuffer.GetWidth(); ++y)
+		for (int x = 0; x < framebuffer.GetWidth(); ++x)
 		{
 			// convert pixels to normalized uv coordinates
-			float u = (x + 0.5f) / framebuffer.GetWidth();
-			float v = 1 - ((y + 0.5f) / framebuffer.GetHeight());
+			float u = static_cast<float>(x + 0.5f) / static_cast<float>(framebuffer.GetWidth());
+			float v = 1 - (static_cast<float>(y + 0.5f) / static_cast<float>(framebuffer.GetHeight()));
 			glm::vec2 uv{ u, v };
 
 			// generate ray from camera through viewport
