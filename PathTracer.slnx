@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PathTracer.vcxproj" Id="fbd23dc4-0adb-4034-80ab-abfbb2f05e91" />
+</Solution>
