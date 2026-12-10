@@ -17,6 +17,7 @@ private:
 
 private:
 	glm::vec3 m_eye{ 0, 0, 0 };
+
 	float m_aspectRatio{ 1.0f };
 
 	glm::vec3 m_forward = glm::vec3(0, 0, -1);

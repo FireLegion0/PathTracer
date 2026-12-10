@@ -6,7 +6,7 @@
 Framebuffer::Framebuffer(SDL_Renderer* renderer, int width, int height)
     : m_width(width),
     m_height(height),
-    m_pixels(width* height, SDL_Color{ 0, 0, 0, 255 })
+    m_pixels(width * height, SDL_Color{ 0, 0, 0, 255 })
 {
     m_texture = SDL_CreateTexture(
         renderer,

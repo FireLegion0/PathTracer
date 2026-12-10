@@ -17,3 +17,12 @@ struct Ray {
 		return at(t);
 	}
 };
+
+struct HitRecord
+{
+	glm::vec3 m_point;
+	glm::vec3 m_normal;
+	float t;
+
+	glm::vec3 m_color;
+};
