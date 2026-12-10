@@ -13,6 +13,8 @@ public:
 	void AddObject(std::unique_ptr<class Object> object);
 
 private:
+	glm::vec3 Trace(const struct Ray& ray, int depth);
+
 	glm::vec3 GetSkyColor(const struct Ray& ray) const;
 
 	std::vector<std::unique_ptr<class Object>> m_objects;

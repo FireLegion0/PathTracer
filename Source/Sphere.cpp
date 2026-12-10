@@ -12,7 +12,7 @@ bool Sphere::Hit(const Ray& ray, float tMin, float tMax, HitRecord& hit) const
 	hit.t = t;
 	hit.m_point = ray.at(t);
 	hit.m_normal = (hit.m_point - m_position) / m_radius;
-	hit.m_color = this->m_color;
+	hit.m_material = this->m_material;
 
 	return true;
 }
