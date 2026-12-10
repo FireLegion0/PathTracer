@@ -34,6 +34,8 @@ void Scene::Render(Framebuffer& framebuffer, Camera& camera, size_t numSamples)
 
 				// Trace the ray and add its color to the pixel's accumulated color.
 				color += Trace(ray, 5);
+
+				//std::cout << "Sample: " << i << std::endl;
 			}
 
 			// Average the accumulated sample colors.
@@ -43,7 +45,9 @@ void Scene::Render(Framebuffer& framebuffer, Camera& camera, size_t numSamples)
 
 			// Set the framebuffer pixel.
 			framebuffer.SetPixel(x, y, pixelColor);
+			//std::cout << "x val: " << x << std::endl;
 		}
+		std::cout << "y val: " << y << std::endl;
 	}
 }
 
